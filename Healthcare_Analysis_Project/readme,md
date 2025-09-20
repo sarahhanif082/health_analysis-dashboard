@@ -1,0 +1,123 @@
+# 📊 Healthcare Analysis – Power BI + SQL Project  
+
+## 📌 Project Overview  
+This project analyzes **patient admissions data** using a combination of:  
+- **MySQL** – for database storage and SQL queries  
+- **Python scripts** – for data loading and preprocessing  
+- **Power BI** – for building an interactive dashboard  
+
+The aim is to help healthcare providers **track admissions, billing, and patient demographics** for better decision-making.  
+
+---
+
+## 🎯 Objectives  
+- Design a **relational healthcare database** in MySQL  
+- Import and preprocess patient data (CSV → SQL)  
+- Run **SQL queries** for insights (admissions, costs, conditions)  
+- Build a **Power BI dashboard** for visualization  
+
+---
+
+## 📂 Project Structure  
+Healthcare_Analysis_Project/
+│
+├── data/
+│ └── healthcare_data.csv # Raw dataset (CSV file)
+│
+├── sql/
+│ ├── create_tables.sql # Database schema
+│ ├── load_data.sql # Data insert statements
+│ └── analysis_queries.sql # SQL analysis queries
+│
+├── scripts/
+│ └── load_data.py # Python script to upload CSV → MySQL
+│
+├── PowerBI/
+│ └── Healthcare_Analysis.pbix # Power BI dashboard
+│
+├── Reports/
+│ └── Healthcare_Dashboard.pdf # Exported PDF of dashboard
+│
+├── Screenshots/
+│ └── dashboard_preview.png # Dashboard preview
+│
+└── README.md # Documentation
+
+---
+
+## 🛠 Tools & Technologies  
+- **Database:** MySQL Workbench 8.0  
+- **Data Loading:** Python (Pandas + SQLAlchemy + PyMySQL)  
+- **Visualization:** Power BI Desktop  
+- **Languages:** SQL, Python, DAX  
+
+---
+
+## ⚙️ Setup Instructions  
+
+### 1️⃣ Database Setup  
+1. Open **MySQL Workbench**  
+2. Run `sql/create_tables.sql` → creates database + tables  
+3. Run `scripts/load_data.py` → loads CSV into MySQL  
+
+### 2️⃣ Verify Data  
+```sql
+USE healthcare_db;
+SELECT COUNT(*) FROM patient_admissions;   -- Total rows
+SELECT * FROM patient_admissions LIMIT 10; -- Preview data
+3️⃣ Run Analysis Queries
+
+Execute queries from sql/analysis_queries.sql (e.g., admissions by hospital, billing totals).
+
+4️⃣ Power BI Dashboard
+
+Open PowerBI/Healthcare_Analysis.pbix in Power BI Desktop
+
+Connect to MySQL (already configured)
+
+Review visuals:
+
+KPI Cards → Total Admissions, Total Billing, Avg Billing
+
+Bar Chart → Admissions by Hospital
+
+Line Chart → Admissions Trend
+
+Pie Chart → Patient Demographics
+
+📊 Dashboard Features
+
+KPIs → Total Admissions, Total Billing, Avg Billing
+
+Visuals → Admissions by hospital, disease, gender, blood type
+
+Trends → Billing & admissions over time
+
+✅ Key Insights
+
+Most admissions concentrated in a few hospitals
+
+Billing amounts vary significantly by condition and admission type
+
+Admissions trends help in forecasting patient load
+
+Patient demographics (age, gender, blood type) influence admission types
+
+🚀 How to Use
+
+Run SQL scripts → load & analyze data
+
+Use Python script → automate data upload
+
+Open Power BI dashboard → visualize insights
+
+📸 Dashboard Preview
+
+(Insert screenshot from Screenshots/dashboard_preview.png)
+
+
+---
+
+👉 This README now **documents SQL + Python + Power BI** together so your teacher sees the full pipeline.  
+
+Do you want me to also **write a mini `analysis_queries.sql` file** with some example queries (admissions by hospital, avg billing per condition, etc.) so you can include it directly?
